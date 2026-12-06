@@ -1,12 +1,10 @@
-# Sum up 5 December's world news in one image
+# makefun-news-image-20261205
 
-Entry for the make.fun bounty
-[`news-image-20261205`](https://make.fun/bounty/news-image-20261205):
-sum up Saturday 5 December 2026's world news in a single image.
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/tiktokrintis-art/makefun-news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/tiktokrintis-art/makefun-news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-`main.py` (Python 3.13) writes the entry image to `/output/entry.png`.
-The image is bundled as base64 text (`entry.png.b64`, 1024×1024) and decoded
-by the program, so both runs produce identical output, with no network access.
+A program that writes one image summing up 5 December 2026's world news in one image.
 
 The image is a newspaper front page for 5 December 2026:
 
@@ -19,6 +17,20 @@ The image is a newspaper front page for 5 December 2026:
 - **Kyiv under fire** — Russian attacks kill at least 12 across Ukraine.
 - Also: F-16 down near Hormuz, Fort Hood shooter executed,
   John Bolton jailed.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+The program decodes the bundled image (`entry.png.b64`, 1024×1024) and writes
+it to `/output/entry.png`. Deterministic: both runs produce identical output,
+with no network access.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
 
 ## License
 
